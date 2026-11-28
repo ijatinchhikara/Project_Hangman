@@ -53,3 +53,17 @@ dkms.conf
 
 # debug information files
 *.dwo
+# Compiled executable
+hangman
+
+# Object files
+*.o
+
+# Debug files
+*.dSYM/
+
+# macOS system files
+.DS_Store
+
+# Editor files
+.vscode/
